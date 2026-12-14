@@ -1,0 +1,6 @@
+{
+  "name": "Pakistan Agri-Smart Engine",
+  "description": "Professional AI agronomist and market analyst for Pakistani farmers, providing seasonal crop advice, weather analysis, and organic farming tips in English and Urdu.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
